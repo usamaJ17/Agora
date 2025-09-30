@@ -64,3 +64,22 @@ Join the Movement
 -----------------
 
 This is an open-source project built by people who believe in a better way to connect online. Whether you are a developer, a designer, or simply someone who shares this vision, we welcome you. Let's build a space that respects our attention, protects our privacy, and actually helps us feel closer to the ones we love.
+
+Frequently Asked Questions (FAQ)
+--------------------------------
+
+### Is the goal to get users to spend more time on Agora?
+
+**No. In fact, our ultimate goal is for you to spend** ***less*** **time online.**
+
+We fundamentally believe that real-world, physical connection is always superior. Agora is designed as a healthy, minimal tool for the times you *can't* be together. Think of it as a quiet mailbox for your friends, not a casino designed to keep you playing. Unlike platforms that measure success by "time on site," our success is when you can meaningfully connect with your circle in a few minutes, close the tab, and feel satisfied and ready to return to your life.
+
+### How is Agora different from other ethical/decentralized social networks like Mastodon?
+
+We have immense respect for projects in the "Fediverse" like Mastodon. The key difference lies in our fundamental purpose and design philosophy.
+
+-   **A Private Space, Not a Public Square:** Agora is not for public broadcasting or discovering new voices. It is designed to be a quiet, private, and simple space exclusively for your close friends and family---a digital hearth.
+
+-   **Intentionally Designed for "Less":** Our web-only, no-push-notification stance is a core feature. We want to break the cycle of addiction by encouraging intentional, less frequent visits, rather than maximizing "engagement."
+
+-   **Radical Simplicity:** We are purpose-built for one thing only: genuine connection with your inner circle. We avoid the complexities of federation or the feature-creep of larger platforms to provide the simplest, calmest experience possible.
